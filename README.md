@@ -34,6 +34,7 @@ Some episodes show code that **intentionally doesn't build**, so you can see Go'
 | 15 | Arrays vs slices | [A Tour of Go: Slices](https://go.dev/tour/moretypes/7), [Effective Go: Arrays](https://go.dev/doc/effective_go#arrays) | [l1e15-slices](l1e15-slices), [l1e15-copy](l1e15-copy) |
 | 16 | The `append` surprise | [A Tour of Go: Slice length and capacity](https://go.dev/tour/moretypes/11), [Go spec: Appending to and copying slices](https://go.dev/ref/spec#Appending_and_copying_slices) | [l1e16-append](l1e16-append), [l1e16-grow](l1e16-grow) |
 | 17 | Maps | [A Tour of Go: Maps](https://go.dev/tour/moretypes/19), [Go spec: Index expressions](https://go.dev/ref/spec#Index_expressions) | [l1e17-nil](l1e17-nil), [l1e17-maps](l1e17-maps) |
+| 18 | How long is café? | [Go spec: String types](https://go.dev/ref/spec#String_types), [Go spec: For statements with range clause](https://go.dev/ref/spec#For_range) | [l1e18-len](l1e18-len), [l1e18-range](l1e18-range) |
 
 ## Checking the examples
 
