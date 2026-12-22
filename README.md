@@ -36,6 +36,12 @@ Some episodes show code that **intentionally doesn't build**, so you can see Go'
 | 17 | Maps | [A Tour of Go: Maps](https://go.dev/tour/moretypes/19), [Go spec: Index expressions](https://go.dev/ref/spec#Index_expressions) | [l1e17-nil](l1e17-nil), [l1e17-maps](l1e17-maps) |
 | 18 | How long is café? | [Go spec: String types](https://go.dev/ref/spec#String_types), [Go spec: For statements with range clause](https://go.dev/ref/spec#For_range) | [l1e18-len](l1e18-len), [l1e18-range](l1e18-range) |
 
+### Level 2: Methods, Interfaces and Errors
+
+| Ep | Title | Source | Code |
+| --- | --- | --- | --- |
+| 1 | Functions are values | [A Tour of Go: Function values](https://go.dev/tour/moretypes/24), [Function closures](https://go.dev/tour/moretypes/25), [Go spec: Function literals](https://go.dev/ref/spec#Function_literals) | [l2e01-closure](l2e01-closure), [l2e01-counter](l2e01-counter) |
+
 ## Checking the examples
 
 `./check.sh` checks every episode with the current Go release. Each one must be `gofmt`-clean and pass `go vet` and `go build`, print exactly its `output.txt` if it has one, or fail with the error text in its `expected.txt`. CI runs this every week, so the examples stay true on the latest Go.
