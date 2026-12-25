@@ -41,6 +41,7 @@ Some episodes show code that **intentionally doesn't build**, so you can see Go'
 | Ep | Title | Source | Code |
 | --- | --- | --- | --- |
 | 1 | Functions are values | [A Tour of Go: Function values](https://go.dev/tour/moretypes/24), [Function closures](https://go.dev/tour/moretypes/25), [Go spec: Function literals](https://go.dev/ref/spec#Function_literals) | [l2e01-closure](l2e01-closure), [l2e01-counter](l2e01-counter) |
+| 2 | Methods on any type | [A Tour of Go: Methods](https://go.dev/tour/methods/1), [Methods are functions](https://go.dev/tour/methods/2), [Methods continued](https://go.dev/tour/methods/3), [Go spec: Method declarations](https://go.dev/ref/spec#Method_declarations) | [l2e02-celsius](l2e02-celsius), [l2e02-int](l2e02-int) |
 
 ## Checking the examples
 

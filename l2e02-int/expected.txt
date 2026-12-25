@@ -1,0 +1,1 @@
+./hello.go:5:9: cannot define new methods on non-local type int
